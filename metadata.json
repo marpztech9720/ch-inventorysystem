@@ -1,0 +1,7 @@
+{
+  "name": "Chrometech Inventory System",
+  "description": "An inventory management system for items and packages, featuring role-based access control, stock management, live inventory tracking, and analytics with a cyberpunk UI theme.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
